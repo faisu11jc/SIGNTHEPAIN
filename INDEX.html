@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pain Game: The Ascent</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="intro-screen">
+        <div id="glowing-door">
+            <div class="door-handle"></div>
+        </div>
+        <p id="tap-text">Tap 3 times to open the door</p>
+    </div>
+
+    <div id="level-select" class="hidden">
+        <h1>THE ASCENT</h1>
+        <div id="level-grid">
+            </div>
+        <p class="hint-text">Prepare for **Pain**</p>
+    </div>
+
+    <div id="game-screen" class="hidden">
+        <div id="game-container">
+            <div id="game-canvas">
+                <div id="player"></div>
+                <div id="text-overlay">pain.</div>
+            </div>
+            <div id="game-ui">
+                <span class="ui-item">Level: <span id="current-level">1-1</span></span>
+                <span class="ui-item controls">Controls: [A/D] Move | [W/Space] Jump | [R] Restart</span>
+                <button id="back-to-levels">Level Select</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>
